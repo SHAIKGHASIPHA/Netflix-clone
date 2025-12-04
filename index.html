@@ -1,0 +1,144 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+      <link rel="icon" type="image/png " href="https://cdn4.iconfinder.com/data/icons/logos-and-brands/512/227_Netflix_logo-1024.png">
+    <style>
+        body {
+            padding: 0;
+            margin: 0;
+        }
+         
+
+        #hero {
+            background:
+                linear-gradient(to bottom, rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)),
+                url("https://assets.nflxext.com/ffe/siteui/vlv3/25f808aa-cecb-4753-8541-9a79f40c18ae/web/IN-en-20251006-TRIFECTA-perspective_507f47be-8780-4697-92cb-0f6c78177b6e_large.jpg");
+
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            color: white;
+            font-size: 30px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        
+            
+        }
+
+        h1 {
+            margin: 3px 0;
+        }
+
+        h5, p {
+            margin: 5px 0;
+        }
+        #net{
+            
+            position: fixed;  /* always visible at top */
+      top: 0;
+      left: 0;
+      width: 100%;
+      color:red;
+      font-size: 24px;
+      text-align:left;
+      padding: 30px 50px;
+      z-index: 1000; 
+      
+
+        }
+        #dropdown{
+           
+            position:fixed;
+            top:0;
+            left:60px;
+        
+             padding: 60 px;
+      font-size: 20px;
+      background-color:black;
+      color: white;
+      border: 1px solid #555;
+      cursor: pointer;
+      margin-left:750px;
+      margin-top:50px;
+      border-radius:  3px;
+        }
+        #sign{
+        
+  position: fixed;
+  top: 30px;       /* distance from top */
+  right: 250px;     /* distance from right */
+  padding: 3px 16px;
+  font-size: 20px;
+  color: white;
+  background-color: red;
+  border: 1px solid black;
+  border-radius: 5px;
+  margin-top:15px;
+  margin-left:20px;
+  z-index: 1000;
+}
+#member{
+    margin-top:30px
+    
+    
+
+}input[type="email"] {
+  width: 400px;
+  padding: 15px;
+  font-size: 18px;
+  border: 1px solid gray;
+  border-radius: 5px;
+  background-color: rgba(0,0,0,0.6);
+  color: white;
+  outline: none;
+}
+input[type="email"]::placeholder {
+  color: #bbb;
+}
+button{
+    background-color:red;
+    color:white;
+    padding:15px 30px;
+    margin-left:10px;
+    border:none;
+    font-size:20;
+    border-radius:5px;
+    cursor: pointer;
+} button:hover{
+    background-color:darkred;
+}
+        
+            </style>
+<body>
+    <div id="hero">
+        
+        <h1><b>Unlimited movies,</b></h1>
+        <h1><b>TV shows and more</b></h1>
+        <h5>Starts at ₹149. Cancel at any time.</h5>
+        <p>Ready to watch? Enter your email to create or restart your membership.</p>
+
+        <div id="net"><header><h1>NETFLIX</h1></header>
+            <div id="lan">
+                <select id="dropdown" name="language">
+                    <option value="English">English</option>
+                    <option value="Tamil">Tamil</option>
+                    <option value="Hindi">Hindi</option>
+                </select>
+        </div>
+            
+        </div>
+        <div id="sign">
+  <a href="form.html" style="color:white; text-decoration:none; font-weight:bold;">SIGN IN</a>
+</div><div id="member">  
+    <input type="email" placeholder="email address" name="useremail"/>
+    <button>GET STARTED</button>
+</div>
+
+
+
+    
+</body>
+</html>
